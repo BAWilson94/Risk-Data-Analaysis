@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+*.pyc
+node_modules
+outputs/**/*.png
+outputs/**/*.ndjson
